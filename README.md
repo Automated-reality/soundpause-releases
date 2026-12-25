@@ -62,6 +62,12 @@ Start speaking with voice dictation or play audio on your PC. Your phone pauses 
 - Stores your code locally using Windows DPAPI on PC and private app storage (`allowBackup="false"`) on Android.
 - Includes a Kill Switch in Android Settings that stops all linked PCs and generates a new code immediately.
 
+## Battery & permissions
+
+- **Bluetooth:** Listens locally for signals from your paired Windows PCs.
+- **Notifications:** Required by Android while SoundPause is actively listening at your desk. Hides automatically after 3 minutes away.
+- **PC auto-wake / Stop optimizing battery usage (optional):** Android 12+ requires this exemption if you want your PC to automatically wake SoundPause when you return to your desk. SoundPause holds no CPU wake locks and still puts itself to sleep after 3 minutes away (using only hardware-filtered low-power Bluetooth at ~0.1%/hr). Typical total impact is roughly 1 to 3% over a full day. You can turn PC auto-wake off anytime in SoundPause Settings and switch Android back to Optimized battery usage.
+
 ## Updates
 
 - **Windows:** Checks in the background and swaps in new releases automatically while keeping your code and settings.
